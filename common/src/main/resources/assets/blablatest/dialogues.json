@@ -18,6 +18,7 @@
     { "action": "wait", "time": 40 },
     { "action": "message", "speaker": 1, "text": "Wow that's incredible" },
     { "action": "sound", "sound": "ambient.cave" },
+    { "action": "wait", "time": 40 },
     { "action": "message", "speaker": 0, "text": "That was scary ! I'm turning back the lights now !" },
     { "action": "clear", "cleared_actions": "fade" },
     { "action": "fade", "from": "FFDDCCFF", "to": "00000000", "time": 30 },
@@ -31,7 +32,7 @@
     { "action": "message", "speaker": 1, "text": "It will count up from 5 every seconds." },
     { "action": "my_cool_action", "start": 5 },
     { "action": "message", "speaker": 0, "text": "So is this library cool ?" },
-    { "action": "choice", "choice1": "Yes !", "next1": "blablatest:cool_library", "save1": "blablatest:cool_library", "action1": "", "choice2": "No...", "next2": "blablatest:uncool_library", "save2": "blablatest:uncool_library", "action2": "" }
+    { "action": "choice", "option1": "Yes !", "next1": "blablatest:cool_library", "save1": "blablatest:cool_library", "action1": "", "option2": "No...", "next2": "blablatest:uncool_library", "save2": "blablatest:uncool_library", "action2": "" }
   ],
 
   "cool_library": [
@@ -43,7 +44,7 @@
     { "action": "message", "speaker": 0, "text": "Well... That's you opinion." },
     { "action": "message", "speaker": 1, "text": "Do you want to rehear our dialogue ?" },
     { "action": "message", "speaker": 1, "text": "You can skip any dialogue by pressing the ESCAPE key." },
-    { "action": "choice", "choice1": "Rewatch", "next1": "see_again", "save1": "see_again", "action1": "", "choice2": "I want to leave !", "next2": "", "save2": "", "action2": "" }
+    { "action": "choice", "option1": "Rewatch", "next1": "see_again", "save1": "see_again", "action1": "", "option2": "I want to leave !", "next2": "", "save2": "", "action2": "" }
   ],
 
   "see_again": [
