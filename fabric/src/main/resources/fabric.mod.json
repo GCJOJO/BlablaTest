@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "blablatest",
+  "version": "${version}",
+  "name": "BlablaTest",
+  "description": "",
+  "authors": [
+    ""
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "MIT",
+  "icon": "assets/blablatest/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.gcjojo.blablatest.fabric.BlablatestFabric"
+    ],
+    "client": [
+      "io.github.gcjojo.blablatest.fabric.client.BlablatestFabricClient"
+    ]
+  },
+  "mixins": [
+    "blablatest.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "architectury": ">=9.2.14",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "speakers" : [
+    { "id": 0, "name": "Speaker 1", "color": "FFFFFFFF", "sounds": [] },
+    { "id": 1, "name": "Speaker 2", "color": "FFFFFFFF", "sounds": [] }
+  ],
+
+  "my_very_cool_dialogue": [
+    { "action": "message", "speaker": 0, "text": "Hello this is my very cool dialogue !" },
+    { "action": "message", "speaker": 1, "text": "Oh wow, this is a very cool dialogue !" },
+    { "action": "message", "speaker": 0, "text": "Look I can even show an image !" },
+    { "action": "image", "id": 0, "image": "minecraft:textures/gui/title/minecraft.png", "y": 40 },
+    { "action": "message", "speaker": 1, "text": "But can you make it move ?" },
+    { "action": "image_move", "image": 0, "x_start": 50, "x_end": 75, "y_start": 40, "y_end": 200 },
+    { "action": "message", "speaker": 0, "text": "Yes of course ! And I can even show a cool fading screen !" },
+    { "action": "fade", "from": "00000000", "to": "FFDDCCFF", "time": 50 },
+    { "action": "wait", "time": 50  },
+    { "action": "message", "speaker": 1, "text": "Wait two seconds please..." },
+    { "action": "wait", "time": 40 },
+    { "action": "message", "speaker": 1, "text": "Wow that's incredible" },
+    { "action": "sound", "sound": "ambient.cave" },
+    { "action": "message", "speaker": 0, "text": "That was scary ! I'm turning back the lights now !" },
+    { "action": "clear", "cleared_actions": "fade" },
+    { "action": "fade", "from": "FFDDCCFF", "to": "00000000", "time": 30 },
+    { "action": "wait", "time": 30  },
+    { "action": "message", "speaker": 1, "text": "I'm going to summon a cow !" },
+    { "action": "hide_ui" },
+    { "action": "command", "command": "summon cow ^ ^ ^5" },
+    { "action": "wait", "time": 80 },
+    { "action": "show_ui" },
+    { "action": "message", "speaker": 1, "text": "Hey look at my custom dialogue action !" },
+    { "action": "message", "speaker": 1, "text": "It will count up from 5 every seconds." },
+    { "action": "my_cool_action", "start": 5 },
+    { "action": "message", "speaker": 0, "text": "So is this library cool ?" },
+    { "action": "choice", "choice1": "Yes !", "next1": "blablatest:cool_library", "save1": "blablatest:cool_library", "action1": "", "choice2": "No...", "next2": "blablatest:uncool_library", "save2": "blablatest:uncool_library", "action2": "" }
+  ],
+
+  "cool_library": [
+    { "action": "message", "speaker": 0, "text": "Yes that's a cool library !" }
+  ],
+
+  "uncool_library" : [
+    { "action": "message", "speaker": 0, "text": "Oh you think that it is not a cool library..." },
+    { "action": "message", "speaker": 0, "text": "Well... That's you opinion." },
+    { "action": "message", "speaker": 1, "text": "Do you want to rehear our dialogue ?" },
+    { "action": "message", "speaker": 1, "text": "You can skip any dialogue by pressing the ESCAPE key." },
+    { "action": "choice", "choice1": "Rewatch", "next1": "see_again", "save1": "see_again", "action1": "", "choice2": "I want to leave !", "next2": "", "save2": "", "action2": "" }
+  ],
+
+  "see_again": [
+    { "action": "message", "speaker": 1, "text": "Ok here we go again !" },
+    { "action": "next", "set": "my_cool_dialogue" }
+  ]
+}
