@@ -25,7 +25,10 @@ subprojects {
 
     repositories {
         mavenLocal()
-        maven { url 'https://jitpack.io' }
+        maven {
+            url 'https://jitpack.io'
+            content { includeGroup "com.github.GCJOJO.BlablaLib" }
+        }
     }
 
     dependencies {
